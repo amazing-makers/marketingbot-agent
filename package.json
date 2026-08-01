@@ -46,7 +46,7 @@
     "postcss": "^8.5.13",
     "postcss-import": "^16.1.1",
     "tailwindcss": "^4.2.4",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "vite": "^8.0.10"
   }
 }
